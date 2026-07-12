@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Local Music for YT Music
 
 A Brave (Chromium) extension that adds a local music library panel, styled to
@@ -123,3 +124,4 @@ The local player bar only appears while the **Local Music panel is open
 AND a track is playing**. Close the panel, or pause, and the bar
 disappears immediately — your normal YT Music player bar underneath is
 never covered otherwise.
+
