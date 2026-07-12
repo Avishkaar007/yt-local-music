@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Local Music for YT Music
 
 A Brave (Chromium) extension that adds a local music library panel, styled to
