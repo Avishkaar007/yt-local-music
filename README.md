@@ -5,7 +5,7 @@ A Brave (Chromium) extension that adds a local music library panel, styled to
 match YouTube Music's own dark UI, directly inside music.youtube.com.
 
 ## Install (unpacked, for development / personal use)
-
+0. Install the release .zip file
 1. Open **brave://extensions**
 2. Turn on **Developer mode** (top-right toggle)
 3. Click **Load unpacked**
